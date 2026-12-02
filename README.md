@@ -30,7 +30,28 @@ Para inicializar o projeto, você precisa ter instalado no seu computador o XAMP
 
 Após isso, baixe o arquivo do OPUS para a sua máquina, ou clone ele pelo GitHub para o Visual Studio na sua versão de preferência. Após isso, crie o arquivo `Conexao.cs` dentro da pasta Data e coloque o seguinte treço de código:
 
-```C#
+``` C#
+﻿using MySqlConnector;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
 
+namespace Opus.Data
+{
+    public class Conexao
+    {
+        private static string connectionString =
+            "server=localhost;" +
+            "database=OpusDB;" +
+            "user=root;" + //Coloque o usuário que você está usando aqui 
+            "password=;" + //Coloque a senha do seu usuário
+            "SslMode=None;";
+
+        public static MySqlConnection ObterConexao()
+        {
+            return new MySqlConnection(connectionString);
+        }
+    }
+}
 ```
- 
