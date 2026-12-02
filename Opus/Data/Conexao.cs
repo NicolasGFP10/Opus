@@ -12,7 +12,7 @@ namespace Opus.Data
             "server=localhost;" +
             "database=OpusDB;" +
             "user=root;" +
-            "password=ni21;" +
+            "password=;" +
             "SslMode=None;";
 
         public static MySqlConnection ObterConexao()
