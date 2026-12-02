@@ -1,6 +1,6 @@
 ## OPUS
 
-#### Introdução
+#### INTRODUÇÃO
 
  O avanço das tecnologias digitais alterou a forma como as pessoas contratam e oferecem serviços. A popularização da internet e dos dispositivos móveis, plataformas digitais passaram a desempenhar um papel importante na intermediação do usuário com o profissional, permitindo que serviços sejam encontrados e contratados de maneira mais rápida e simplificada. Este modelo de intermediação digital se tornou presente em diferentes ambientes, como manutenção residencial, serviços técnicos, assistência profissional e atividades autônomas.
 
