@@ -1,6 +1,6 @@
-# OPUS
+## OPUS
 
-### Introdução
+#### Introdução
 
  O avanço das tecnologias digitais alterou a forma como as pessoas contratam e oferecem serviços. A popularização da internet e dos dispositivos móveis, plataformas digitais passaram a desempenhar um papel importante na intermediação do usuário com o profissional, permitindo que serviços sejam encontrados e contratados de maneira mais rápida e simplificada. Este modelo de intermediação digital se tornou presente em diferentes ambientes, como manutenção residencial, serviços técnicos, assistência profissional e atividades autônomas.
 
@@ -16,9 +16,7 @@ Nesse contexto, surge a dúvida: como desenvolver uma plataforma digital que aju
   Para a realização do trabalho, utiliza-se a metodologia ágil Scrum, além de testes de qualidade visual e desempenho, com o intuito de garantir o funcionamento adequado do sistema desenvolvido.
 O presente trabalho está estruturado em quatro capítulos. O primeiro capítulo apresenta a introdução, o segundo a fundamentação teórica do trabalho, o terceiro sobre o desenvolvimento do sistema, e o quarto sobre os resultados obtidos e as considerações finais.
 
-### COMO USAR?
-
-#### Passos iniciais
+#### COMO USAR?
 
 Para inicializar o projeto, você precisa ter instalado no seu computador o XAMPP, pois ele contem o SGBD MariaDB instalado por padrão, após isso, coloque o arquivo SQL, dentro da pasta `Data`, no MariaDB. Para acessar é bem simples, siga os seguintes passos:
 
