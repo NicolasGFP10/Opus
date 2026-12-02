@@ -28,7 +28,7 @@ Para inicializar o projeto, você precisa ter instalado no seu computador o XAMP
 4. Crie o banco de dados do sistema pelo comando `CREATE DATABASE OpusDB; EXIT;` (sair faz parte do procedimento);
 5. Execute o comando `mariadb -u seu_usuario -p OpusDB < /caminho/para/arquivo.sql`.
 
-Após isso, baixe o arquivo do OPUS para a sua máquina, ou clone ele pelo GitHub para o Visual Studio na sua versão de preferência. Após isso, crie o arquivo `Conexao.cs` dentro da pasta Data e coloque o seguinte treço de código:
+Após isso, baixe o arquivo do OPUS para a sua máquina, ou clone ele pelo GitHub para o Visual Studio na sua versão de preferência. Depois, crie o arquivo `Conexao.cs` dentro da pasta Data e coloque o seguinte treço de código:
 
 ``` C#
 ﻿using MySqlConnector;
@@ -55,3 +55,5 @@ namespace Opus.Data
     }
 }
 ```
+
+Esse arquivo faz a conexão do sistema OPUS com o SGBD MariaDB. Após seguir esses passos, o sistema deve operar corretamente.
