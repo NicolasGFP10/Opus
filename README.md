@@ -1,4 +1,4 @@
-# Opus
+# OPUS
 
 ### Introdução
 
@@ -16,5 +16,21 @@ Nesse contexto, surge a dúvida: como desenvolver uma plataforma digital que aju
   Para a realização do trabalho, utiliza-se a metodologia ágil Scrum, além de testes de qualidade visual e desempenho, com o intuito de garantir o funcionamento adequado do sistema desenvolvido.
 O presente trabalho está estruturado em quatro capítulos. O primeiro capítulo apresenta a introdução, o segundo a fundamentação teórica do trabalho, o terceiro sobre o desenvolvimento do sistema, e o quarto sobre os resultados obtidos e as considerações finais.
 
+### COMO USAR?
 
+#### Passos iniciais
+
+Para inicializar o projeto, você precisa ter instalado no seu computador o XAMPP, pois ele contem o SGBD MariaDB instalado por padrão, após isso, coloque o arquivo SQL, dentro da pasta `Data`, no MariaDB. Para acessar é bem simples, siga os seguintes passos:
+
+1. Acesse a pasta do MariaDB, localizado (no sistema operacional Windows) em `xampp/mysql/bin`;
+2. Execute pelo CMD o comando `mysql -u root -p`;
+3. Digite a senha solicitada, ou crie uma nova;
+4. Crie o banco de dados do sistema pelo comando `CREATE DATABASE OpusDB; EXIT;` (sair faz parte do procedimento);
+5. Execute o comando `mariadb -u seu_usuario -p OpusDB < /caminho/para/arquivo.sql`.
+
+Após isso, baixe o arquivo do OPUS para a sua máquina, ou clone ele pelo GitHub para o Visual Studio na sua versão de preferência. Após isso, crie o arquivo `Conexao.cs` dentro da pasta Data e coloque o seguinte treço de código:
+
+```C#
+
+```
  
